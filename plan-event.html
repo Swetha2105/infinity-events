@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Plan Your Event | INFINITY EVENTS</title><meta name="description" content="Submit a personalized event enquiry to INFINITY EVENTS and continue by WhatsApp.">
+  <link rel="icon" href="favicon.svg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="plan-event"><div id="site-header"></div><main>
+<section class="page-hero"><div class="container reveal"><p class="eyebrow">Tell us your vision</p><h1>Plan Your Event</h1><p>Share the details, and we will prepare your WhatsApp enquiry.</p></div></section>
+<section class="section section-soft"><div class="container" style="max-width:920px"><form class="form-card" id="eventEnquiryForm" novalidate>
+  <div class="form-grid">
+    <div class="form-group"><label for="fullName">Full Name *</label><input id="fullName" name="fullName" autocomplete="name" required><div class="error"></div></div>
+    <div class="form-group"><label for="mobile">Mobile Number *</label><input id="mobile" name="mobile" inputmode="tel" autocomplete="tel" placeholder="+91 98765 43210" required><div class="error"></div></div>
+    <div class="form-group"><label for="email">Email Address</label><input id="email" name="email" type="email" autocomplete="email"><div class="error"></div></div>
+    <div class="form-group"><label for="eventCategory">Event Category *</label><select id="eventCategory" name="eventCategory" required><option value="">Select a category</option><option>Wedding & Marriage</option><option>Birthday & Personal Celebration</option><option>Engagement & Pre-Wedding</option><option>Baby Shower</option><option>Traditional / Family Function</option><option>Corporate / Business</option><option>School / College</option><option>Festival / Community</option><option>Private / Theme Party</option><option>Religious / Spiritual</option><option>Special / Surprise Occasion</option><option>Other</option></select><div class="error"></div></div>
+    <div class="form-group"><label for="eventType">Event Type *</label><input id="eventType" name="eventType" placeholder="e.g. Engagement ceremony" required><div class="error"></div></div>
+    <div class="form-group"><label for="eventDate">Preferred Event Date *</label><input id="eventDate" name="eventDate" type="date" required><div class="error"></div></div>
+    <div class="form-group"><label for="eventLocation">Event Location *</label><input id="eventLocation" name="eventLocation" placeholder="Town or venue" required><div class="error"></div></div>
+    <div class="form-group"><label for="guests">Expected Number of Guests *</label><input id="guests" name="guests" type="number" min="1" required><div class="error"></div></div>
+    <div class="form-group full"><label for="budget">Approximate Budget *</label><select id="budget" name="budget" required><option value="">Select budget range</option><option>Below ₹5,000</option><option>₹5,000–₹10,000</option><option>₹10,000–₹25,000</option><option>₹25,000–₹50,000</option><option>₹50,000–₹1,00,000</option><option>Above ₹1,00,000</option><option>Let's Discuss My Budget</option></select><div class="error"></div></div>
+    <div class="form-group"><label for="theme">Preferred Theme</label><input id="theme" name="theme" placeholder="e.g. Traditional, floral, modern"></div>
+    <div class="form-group"><label>Required Services</label><div class="checkbox-grid"><label><input type="checkbox" name="requiredServices" value="Decoration"> Decoration</label><label><input type="checkbox" name="requiredServices" value="Catering"> Catering</label><label><input type="checkbox" name="requiredServices" value="Photography"> Photography</label><label><input type="checkbox" name="requiredServices" value="DJ / Music"> DJ / Music</label><label><input type="checkbox" name="requiredServices" value="Venue"> Venue</label><label><input type="checkbox" name="requiredServices" value="Complete coordination"> Complete coordination</label></div></div>
+    <div class="form-group full"><label>Do you already have an event idea? *</label><div class="radio-row"><label><input id="ideaYes" type="radio" name="hasIdea" value="Yes" required> Yes</label><label><input id="ideaNo" type="radio" name="hasIdea" value="No" required> No</label></div><div class="error"></div></div>
+    <div class="form-group full conditional" id="ideaMessage"><p id="ideaYesMessage"><strong>Great!</strong> Share your ideas and preferences. We'll organize the event according to your vision.</p><p id="ideaNoMessage"><strong>No worries!</strong> Our team will suggest creative themes and arrangements according to your budget.</p></div>
+    <div class="form-group full"><label for="eventIdea">Describe Your Event Idea</label><textarea id="eventIdea" name="eventIdea" placeholder="Tell us about the mood, theme or special requirements"></textarea></div>
+    <div class="form-group full"><label for="additionalRequirements">Additional Requirements</label><textarea id="additionalRequirements" name="additionalRequirements" placeholder="Anything else we should know?"></textarea></div>
+  </div>
+  <button class="btn mt-4" type="submit"><i class="fa-brands fa-whatsapp"></i> Send Enquiry via WhatsApp</button>
+  <div class="form-success" id="formSuccess">Your enquiry is ready to send. Please send the WhatsApp message to complete your enquiry.</div>
+</form></div></section>
+</main><div id="site-footer"></div>
+<div class="floating-actions"><a class="float-btn whatsapp-btn" href="https://wa.me/917667643764" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><button class="float-btn back-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button></div>
+<script src="js/components.js"></script><script src="js/main.js"></script><script src="js/form.js"></script></body></html>
