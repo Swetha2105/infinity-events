@@ -2,7 +2,7 @@ async function loadComponent(selector, file) {
   const target = document.querySelector(selector);
   if (!target) return;
   try {
-    const response = await fetch(file);
+    const response = await fetch(file, {cache: "no-cache"});
     if (!response.ok) throw new Error(`Unable to load ${file}`);
     target.innerHTML = await response.text();
   } catch (error) {
