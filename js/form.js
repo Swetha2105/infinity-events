@@ -6,6 +6,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const ideaNo = document.querySelector("#ideaNo");
   const ideaBox = document.querySelector("#ideaMessage");
   const ideaText = document.querySelector("#eventIdea");
+  const selectedService = new URLSearchParams(window.location.search).get("service");
+  const eventType = form.querySelector("#eventType");
+  if (selectedService && eventType && !eventType.value) {
+    eventType.value = selectedService;
+  }
 
   const updateIdea = () => {
     if (!ideaBox) return;
