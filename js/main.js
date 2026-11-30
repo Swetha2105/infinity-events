@@ -62,9 +62,9 @@ function setupBackToTop() {
 
 function setupFloatingActions() {
   const phone = document.querySelector(".call-float");
-  if (phone) phone.href = "tel:+917667643764";
+  if (phone) phone.href = "tel:+919363743764";
   const whatsapp = document.querySelector(".whatsapp-btn");
-  if (whatsapp) whatsapp.href = "https://wa.me/917667643764";
+  if (whatsapp) whatsapp.href = "https://wa.me/919363743764";
 }
 
 function setupSmoothLinks() {

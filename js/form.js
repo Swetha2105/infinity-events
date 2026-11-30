@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const success = document.querySelector("#formSuccess");
     if (success) success.classList.add("show");
-    const url = "https://wa.me/917667643764?text=" + encodeURIComponent(message);
+    const url = "https://wa.me/919363743764?text=" + encodeURIComponent(message);
     window.open(url, "_blank", "noopener");
   });
 
