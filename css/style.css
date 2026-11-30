@@ -165,8 +165,8 @@ body[data-page="faq"]::before{background:linear-gradient(rgba(247,243,237,.94),r
 }
 @media(max-width:860px){
   .navbar-shell{height:78px}.brand{min-width:0}.brand img{width:58px;height:58px}.brand-copy strong{font-size:1.55rem}
-  .menu-toggle{display:block}.nav-menu{position:fixed;z-index:1100;top:78px;right:12px;width:min(360px,calc(100vw - 24px));height:calc(100vh - 90px);padding:20px;display:flex;align-items:stretch;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;border:1px solid rgba(197,161,91,.42);border-radius:4px 4px 18px 18px;background:linear-gradient(160deg,#39284a,#251632);box-shadow:-15px 20px 40px rgba(24,14,32,.34);transform:translateX(calc(100% + 24px));transition:.35s}
-  .nav-menu.open{transform:none}.nav-menu>a{font-size:.95rem;padding:13px 10px;color:rgba(255,255,255,.92)}.nav-menu>a:not(.nav-cta)::after{left:10px;right:auto;width:45px;bottom:7px}.nav-menu .nav-cta{margin:8px 0}
+  .menu-toggle{display:block}.nav-menu{position:fixed;z-index:1100;top:78px;right:12px;width:min(360px,calc(100vw - 24px));height:calc(100vh - 90px);padding:20px;display:flex;align-items:stretch;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;border:1px solid rgba(197,161,91,.42);border-radius:4px 4px 18px 18px;background:linear-gradient(160deg,#39284a,#251632);box-shadow:-15px 20px 40px rgba(24,14,32,.34);opacity:0;visibility:hidden;pointer-events:none;transform:translateY(-8px);transition:opacity .25s,transform .25s,visibility .25s}
+  .nav-menu.open{opacity:1;visibility:visible;pointer-events:auto;transform:none}.nav-menu>a{font-size:.95rem;padding:13px 10px;color:rgba(255,255,255,.92)}.nav-menu>a:not(.nav-cta)::after{left:10px;right:auto;width:45px;bottom:7px}.nav-menu .nav-cta{margin:8px 0}
   .menu-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}.menu-toggle.open span:nth-child(2){opacity:0}.menu-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
   .grid-2,.grid-3,.process-grid,.plan-cards,.gallery-grid{grid-template-columns:1fr 1fr}.grid-4{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}
 }
