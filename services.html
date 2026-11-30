@@ -30,12 +30,8 @@ document.write([
 ].map((item,i)=>`<article class="service-card reveal"><img src="${item[1]}?auto=format&fit=crop&w=800&q=80" alt="${item[0]}" loading="lazy" decoding="async"><div class="service-card-body"><h3>${item[0]}</h3><p>${item[2]}</p><div class="card-actions"><a class="small-btn" href="gallery.html">Explore More</a><a class="small-btn primary" href="plan-event.html?service=${encodeURIComponent(item[0])}">Enquiry</a></div></div></article>`).join(""));
 </script>
 </div></div></section>
-<section class="section section-soft"><div class="container"><div class="text-center mb-5 reveal"><p class="eyebrow">Additional services</p><h2>Every Detail, Covered</h2></div><div class="grid-4">
-<script>
-document.write(["Stage Decoration","Balloon Decoration","Floral Decoration","Wedding Decoration","Catering and Food Arrangements","Photography and Videography","Venue Booking","DJ and Music","Lighting and Sound","Digital Invitations","Printed Invitations","Return Gifts","Customized Gifts","Anchoring and Entertainment","Welcome Setup","Guest Management","Transportation Arrangements","Complete Event Coordination"].map(name=>`<article class="feature-card reveal"><i class="fa-solid fa-check"></i><h3>${name}</h3><p>Available individually or as part of a complete event plan.</p></article>`).join(""));
-</script>
-</div></div></section>
+<section class="section section-soft"><div class="container"><div class="text-center mb-5 reveal"><p class="eyebrow">Additional services</p><h2>Every Detail, Covered</h2></div><div class="grid-4" id="additionalServices"></div></div></section>
 <section class="cta-band reveal"><h2>Do you need a complete event package?</h2><p>Share your idea and budget. We will prepare a personalized arrangement.</p><a class="btn" href="plan-event.html">Request an Enquiry</a></section>
 </main><div id="site-footer"></div>
 <div class="floating-actions"><a class="float-btn whatsapp-btn" href="https://wa.me/919363743764" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a><button class="float-btn back-top" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button></div>
-<script src="js/components.js"></script><script src="js/main.js"></script></body></html>
+<script src="js/additional-services.js"></script><script src="js/components.js"></script><script src="js/main.js"></script></body></html>

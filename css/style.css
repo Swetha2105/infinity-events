@@ -64,6 +64,13 @@ h2{font-size:clamp(2rem,4vw,3.25rem);color:var(--purple)}
 .image-frame::after{content:"";position:absolute;inset:14px;border:1px solid rgba(197,161,91,.65);pointer-events:none}
 .feature-card,.service-card,.package-card,.contact-card,.testimonial,.process-card{background:var(--white);border:1px solid rgba(48,32,68,.08);border-radius:var(--radius);box-shadow:0 12px 35px rgba(48,32,68,.07)}
 .feature-card{padding:28px}
+.event-category-card{overflow:hidden;padding:0}
+.event-category-card>img{width:100%;height:180px;object-fit:cover}
+.event-category-copy{padding:22px}
+.additional-service-card{overflow:hidden;padding:0}
+.additional-service-card>img{width:100%;height:150px;object-fit:cover}
+.additional-service-copy{padding:20px}
+.additional-service-card h3{margin:0 0 10px}
 .philosophy-cards .feature-card{color:#625a69}
 .philosophy-cards .feature-card h3{color:var(--purple)}
 .feature-card i,.contact-card i{color:var(--gold);font-size:1.55rem}
