@@ -131,7 +131,7 @@ h2{font-size:clamp(2rem,4vw,3.25rem);color:var(--purple)}
 .plan-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
 .site-footer{background:var(--purple);color:rgba(255,255,255,.78)}
 .footer-grid{width:min(1180px,calc(100% - 40px));margin:auto;display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:36px;padding:65px 0 45px}
-.footer-brand{display:inline-flex;width:132px;height:132px;margin-bottom:14px;align-items:center;justify-content:flex-start;border:0;border-radius:0;background:transparent}
+.footer-brand{display:inline-flex;width:132px;height:132px;margin:0 0 14px;align-items:center;justify-content:flex-start;border:0;border-radius:0;background:transparent}
 .footer-brand img{width:132px;height:132px;object-fit:contain;border:0;border-radius:0}
 .footer-grid h3{color:var(--gold);font-family:Poppins;font-size:.85rem;text-transform:uppercase;letter-spacing:.12em}
 .footer-grid a{display:block;color:rgba(255,255,255,.78);margin:7px 0}
